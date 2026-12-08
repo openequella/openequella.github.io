@@ -1,5 +1,29 @@
 [
 	{
+		"version": "2026.1.1",
+		"html_url": "https://github.com/openequella/openEQUELLA/releases/tag/2026.1.1",
+		"release_date": "2026-10-01",
+		"ref": "eef854b1048eeb1b2686aeca1dd202751d5b9dfc"
+	},
+	{
+		"version": "2026.1.0",
+		"html_url": "https://github.com/openequella/openEQUELLA/releases/tag/2026.1.0",
+		"release_date": "2026-09-04",
+		"ref": "25e9002452cf7d18ec96500cdfdb433126e70cac"
+	},
+	{
+		"version": "2025.2.0",
+		"html_url": "https://github.com/openequella/openEQUELLA/releases/tag/2025.2.0",
+		"release_date": "2026-01-12",
+		"ref": "8bd24b1dcf26cc3d74757e6b982fc1971a7d6767"
+	},
+	{
+		"version": "2025.1.0",
+		"html_url": "https://github.com/openequella/openEQUELLA/releases/tag/2025.1.0",
+		"release_date": "2025-05-01",
+		"ref": "fc6c577620954f611cc6b755bf4b275028da8598"
+	},
+	{
 		"version": "2024.2.0",
 		"html_url": "https://github.com/openequella/openEQUELLA/releases/tag/2024.2.0",
 		"release_date": "2024-12-20",
