@@ -16,7 +16,7 @@ openEQUELLA provides a taxonomy engine that is scalable to facilitate taxonomies
 
 The purpose of this guide is to provide system administrators and content creators with an understanding of the openEQUELLA Taxonomies tool to enable successful taxonomy creation and management.
 
-Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA, and as such may differ in appearance to your own installation. Where possible the examples in this guide use the schemas, collections, contribution wizards and power searches provided in the openEQUELLA Vanilla Institution.
+Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA, and as such may differ in appearance to your own installation. Where possible the examples in this guide use a common set of example schemas, collections, contribution wizards and power searches.
 
 ## Taxonomies tool
 

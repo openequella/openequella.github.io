@@ -66,7 +66,7 @@ At this point, openEQUELLA is 'running', but still needs an institution to be us
 
 ## Import an Institution
 
-1. Download the preconfigured [institution](https://github.com/openequella/openequella.github.io/blob/master/guides/6.4VanillaReferenceInstitution.tgz).
+1. Obtain the institution export you wish to import, for example one exported from another openEQUELLA server (see [Manage openEQUELLA institutions](../guides/ManageInstitutions.md)).
 1. Using the server admin pages, import the institution
 1. After the import completes, click '**Return to Institution Management**'
 1. Your newly imported institution should be enabled on the '**Institutions**' page. Click '**Login**' under '**Actions**'

@@ -38,7 +38,7 @@ websites, including those of CA and CLNZ, the Australian Copyright Council, the 
 Council of New Zealand, and AUSTLII.
 
 The examples in this guide are based on the schemas, citations, XSL transformations,
-collections, courses, remote repository searches, advanced searches and security that are provided with the openEQUELLA Vanilla Copyright Collections and provide a starting point for creating custom configurations that closely fit the institution’s purpose. 
+collections, courses, remote repository searches, advanced searches and security of a set of example Copyright collections, which provide a starting point for creating custom configurations that closely fit the institution’s purpose. 
 
 Please note that this guide is based on Australian and New Zealand Copyright regulations. It has been developed to reflect the full capabilities of openEQUELLA and as such may differ in appearance from your own installation.
 
@@ -98,8 +98,7 @@ interoperability of resources. The most widely recognised metadata schema for le
 objects is the internationally recognised IEEE 1484.12.1 Standard for Learning Object
 Metadata (LOM) available at http://ieeeltsc.org/.
 
-openEQUELLA provides a LOM compliant schema called the Generic Schema with the openEQUELLA
-Vanilla Institution and it provides a starting point for creating custom metadata schemas that closely fit the institution’s purpose. The examples in this section are based on the Generic Schema but only mandatory nodes required to create Copyright copyright compliant collection definitions are described. Other nodes can be added as per the institution’s requirements; however it is essential that nodes are not removed and the structure and naming conventions are maintained.
+The examples in this section are based on a LOM compliant schema called the Generic Schema, which provides a starting point for creating custom metadata schemas that closely fit the institution’s purpose. Only mandatory nodes required to create Copyright copyright compliant collection definitions are described. Other nodes can be added as per the institution’s requirements; however it is essential that nodes are not removed and the structure and naming conventions are maintained.
 
 To enable the copyright compliance features in openEQUELLA to function correctly, a specific Copyright schema is required.
 
@@ -186,7 +185,6 @@ collection resources are not updated and can exhibit unexpected behaviour.)
 Importing an Extensible Stylesheet Language Transformation (XSLT) can transform
 resource metadata, for example to provide a link between a search and resources in a
 Parent (holding) collection. Transformations are added in the Transformations page.
-Example import transformations are provided with the openEQUELLA Vanilla Institution.
 
 To add an import transformation
 1. Select the Transformations tab in the Schema Editor to display the
@@ -199,8 +197,7 @@ Transformations page.
 When citing licensed material and institution-preferred style can be selected to display in
 the LMS. Citations can be configured in the Citations page. Various citation styles can be
 added (APA, Chicago, Harvard, etc.) for use with resources associated with the schema
-(by a collection using the schema). The citation information is gathered from the schema metadata and transformed into the appropriate format by an XSLT. Example generic
-citation styles are provided with the openEQUELLA Vanilla Institution.
+(by a collection using the schema). The citation information is gathered from the schema metadata and transformed into the appropriate format by an XSLT.
 
 To add a citation
 1. Select the Citations tab in the Schema Editor to display the Citations page.
@@ -241,7 +238,7 @@ Books or Journals collections and portion resources (extracts, chapters, article
 
 Parent (holding) collections are used to easily differentiate the types of copyright content and these are typically a book collection and a journal collection. openEQUELLA places no limit on the number of collections with the number being dictated by the reporting granularity.
 
-openEQUELLA provides copyright compliant collections with the openEQUELLA Vanilla Institution and they provide a starting point for creating custom collections that closely fit the institution’s purpose. The examples in this section are based on two Parent (holding) collections called Books and Journals and a portion collection called eReserve articles.
+The examples in this section are based on two Parent (holding) collections called Books and Journals and a portion collection called eReserve articles.
 
 ### Create collection definitions
 Creating a collection definition requires that the metadata schema has been defined.
@@ -1120,9 +1117,7 @@ openEQUELLA Courses are used for copyright licence activation to show where the 
 content is used. Courses in openEQUELLA should reflect the courses (by using the same course
 codes) used by any associated Learning Management System (LMS) such as Blackboard™ or
 Moodle™.
-E
-QUELLA provides a sample course called openEQUELLA 101 with the openEQUELLA Vanilla Institution
-and it provides a starting point for creating custom courses that closely fit the institution’s purpose. The examples in this section are based on the openEQUELLA 101 Course.
+The examples in this section are based on a sample course called openEQUELLA 101.
 openEQUELLA courses can be archived for future use or multiple courses can be imported in
 bulk by uploading a CSV file with appropriate information. 
 
@@ -1371,8 +1366,7 @@ library search option is also available. The library search only searches Z39.50
 types and it also can automatically populate fields in the Parent (holding) collection
 contribution wizard. Advanced or basic searches can be configured depending on the type of searches the Z39.50 host supports. The advanced searching option provides the user with a greater selection of search conditions in the one query and basic searching presents a single keyword field that only accepts a simple search term.
 
-openEQUELLA provides a sample remote repository search called Books – Libraries Australia with
-the openEQUELLA Vanilla Institution and it provides a starting point for creating custom remote repository searches that closely fit the institution’s purpose. The examples in this section are based on the Books – Libraries Australia remote repository search.
+The examples in this section are based on a sample remote repository search called Books – Libraries Australia.
 
 ### Create a remote repository search 
 
@@ -1445,8 +1439,7 @@ indexed for advanced searching, enabling refined searches over particular resour
 A collection could be made up of hundreds of resources, making a refined search a very
 useful tool.
 
-openEQUELLA provides a sample advanced search called eReserve with the openEQUELLA Vanilla
-Institution and it provides a starting point for creating custom advanced searches that closely fit the institution’s purpose. The examples in this section are based on the eReserve advanced search that is linked to the Parent (holding) resources (Books and Journals) and the portion resource (eReserve articles) collections. (NOTE: Alternatively a separate advanced search can be configured for each collection.) 
+The examples in this section are based on a sample advanced search called eReserve that is linked to the Parent (holding) resources (Books and Journals) and the portion resource (eReserve articles) collections. (NOTE: Alternatively a separate advanced search can be configured for each collection.) 
 
 ### Create an advanced search
 Advanced searches are created and modified using the Advanced Searches tool

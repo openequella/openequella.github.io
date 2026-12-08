@@ -26,8 +26,8 @@ The purpose of this guide is to provide content contributors, such as lecturers,
 Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA and as such may differ in appearance to your own installation and as it is based on Australian and New Zealand Copyright regulations it will have varying levels of applicability around the
 world. Contact the system administrator for access to extra features or to reconfigure your installation.
 
-Where possible the examples in this guide use the Collections, Contribution Wizards and
-Power Searches provided in the openEQUELLA Vanilla Institution. (Note: There are no workflows associated with these vanilla collections and hence the resources do not go through a moderation process.)
+Where possible the examples in this guide use a common set of example Collections, Contribution Wizards and
+Power Searches. (Note: There are no workflows associated with these example collections and hence the resources do not go through a moderation process.)
 
 ### Contribute copyright compliant resources
 openEQUELLA enables users to create, manage and search for copyright compliant content

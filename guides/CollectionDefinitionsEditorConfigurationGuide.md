@@ -27,7 +27,7 @@ Collection definitions wrap important information (metadata) and processes aroun
 
 A metadata schema must be defined before a collection definition can be created. 
 
-An instance of the schema metadata is associated with each resource contributed to the collection and controls the resource’s lifecycle and search ability. The example in this guide uses the Generic Schema provided with the openEQUELLA Vanilla Institution. [The openEQUELLA Vanilla Institution is available here.](6.4VanillaReferenceInstitution.tgz)
+An instance of the schema metadata is associated with each resource contributed to the collection and controls the resource’s lifecycle and search ability. The example in this guide uses a schema called the Generic Schema.
 
 Schemas are created using the Metadata Schemas tool from the Administration Console. 
 

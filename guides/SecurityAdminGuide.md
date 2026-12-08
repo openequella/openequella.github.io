@@ -23,8 +23,6 @@ The purpose of this guide is to provide administrators with an overview of the v
 
 Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA, and as such may differ in appearance to your own installation. 
 
-Where possible the examples in this guide are provided in the openEQUELLA Vanilla Institution.   
-
 ## Access control lists 
 
 After an openEQUELLA installation, the system administrator will implement security settings as required by their institution. This typically requires modification of the default ACLs. 

@@ -15,7 +15,7 @@ A metadata schema (schema) is a storage structure used to hold an item’s metad
 
 The purpose of this guide is to provide system administrators with an understanding of the openEQUELLA Metadata Schemas tool to enable successful management of metadata.
 
-Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA and as such may differ in appearance to your own installation. The examples in this guide use a LOM compliant schema called the Generic Schema and a Generic citation provided in the openEQUELLA Vanilla Institution. Information on institution management is provided in the openEQUELLA Installation and Administration Guides.
+Please note that this guide has been developed to best reflect the full capabilities of openEQUELLA and as such may differ in appearance to your own installation. The examples in this guide use a LOM compliant schema called the Generic Schema and a Generic citation. Information on institution management is provided in the openEQUELLA Installation and Administration Guides.
 
 ## Metadata schemas
 The most widely recognized metadata schema for learning objects is the internationally recognized IEEE 1484.12.1 Standard for Learning Object Metadata (LOM) standard available from:
@@ -38,7 +38,7 @@ Metadata schemas are the core of item management in openEQUELLA, providing stora
 * for workflow control (moderation)
 * for informational display to users
 
-openEQUELLA provides a LOM compliant schema called the Generic Schema with each openEQUELLA Vanilla Institution and it provides a starting point for creating custom metadata schemas that closely fit the institution’s purpose. 
+The examples in this guide are based on a LOM compliant schema called the Generic Schema, which provides a starting point for creating custom metadata schemas that closely fit the institution’s purpose. 
 
 Before creating or modifying a schema gaining a clear understanding of the required business processes greatly simplifies schema creation.
 
@@ -239,7 +239,7 @@ The Transformation tab comprises the Import Transformations and Export Transform
 5. Use the Add, Edit or Remove buttons as necessary to perform the associated actions.
 
 ### Citations tab
-When citing licensed material an institution-preferred style can be selected. Citations can be configured in the Citations page. Various citation styles can be added (Harvard, Chicago etc.) for use with items associated with the schema (by a collection using the schema). The citation information is gathered from the schema metadata and transformed into the appropriate format by an XSLT. A generic citation style is provided with the openEQUELLA Vanilla Institution.
+When citing licensed material an institution-preferred style can be selected. Citations can be configured in the Citations page. Various citation styles can be added (Harvard, Chicago etc.) for use with items associated with the schema (by a collection using the schema). The citation information is gathered from the schema metadata and transformed into the appropriate format by an XSLT.
 
 The Citations tab includes the following elements:
 * Add—adds a new row to the citation pane.
@@ -337,4 +337,4 @@ a11c588d-79a3-aa90-7fd9-6f641cd47db3
 
 ## Copyright compliance schema
 
-Copyright nodes are provided in the Generic schema in the EQUELLA Vanilla Institution. 
+Copyright nodes are provided in the Generic schema. 
